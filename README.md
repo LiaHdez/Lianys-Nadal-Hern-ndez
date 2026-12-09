@@ -10,3 +10,4 @@ MI PRIMER REPOSITORIO DE GITHUB
 ## Utilidad de la Asignatura
 Esta asignatura proporciona los conocimientos fundamentales sobre sistemas informáticos y herramientas digitales esenciales.
 Además, permite desarrollar habilidades prácticas para resolver problemas tecnológicos en el ámbito académico y profesional.
+Campus: Jerez de la Frontera.
